@@ -1,13 +1,15 @@
 cv:
   name: Aswin Giri Jawahar
-  label: Postdoctoral Fellow and entrepreneur
+  headline: Postdoctoral Fellow and entrepreneur
   email: aswin.giri28@gmail.com
   location: Chennai, India
-  summary: Postdoctoral Fellow at IIT Madras working in air quality management. Research interests include air quality perception, low-cost sensing, computer vision, and localised urban air quality management.
   social_networks:
     - network: LinkedIn
       username: aswingiri28
   sections:
+    Profile:
+      - Postdoctoral Fellow at IIT Madras working in air quality management. Research interests include air quality perception, low-cost sensing, computer vision, and localised urban air quality management.
+
     Experience:
       - company: Indian Institute of Technology Madras
         position: Postdoctoral Fellow
@@ -17,104 +19,103 @@ cv:
       - company: Indian Institute of Technology Madras
         position: Post-Doctoral Equivalent Fellow
         location: Chennai, India
-        start_date: 2024-06
-        end_date: 2024-12
+        start_date: "2024-06"
+        end_date: "2024-12"
 
       - company: SENSurAir Private Limited
         position: CEO and Co-founder
         location: Chennai, India
-        start_date: 2021
+        start_date: "2021"
         end_date: present
-        summary: Co-founded a start-up developing affordable air quality monitoring solutions. Managed grants and engaged with stakeholders; two products reached commercialization. The company is incubated by IITM Pravartak Technologies Foundation and IITM Incubation Cell.
+        summary: Co-founded a start-up developing affordable air quality monitoring solutions. Managed grants and engaged with stakeholders; two products progressed from laboratory development to pilot scale. The company is incubated by IITM Pravartak Technologies Foundation and IITM Incubation Cell.
 
       - company: Indian Institute of Technology Madras
         position: Teaching Assistant
         location: Chennai, India
-        start_date: 2020
-        end_date: 2024
+        start_date: "2020"
+        end_date: "2024"
         summary: Teaching assistant to Prof. Shiva Nagendra for courses in environmental monitoring, air and water quality modelling, urban transport, and pollution control.
 
       - company: Hokkaido University
         position: Research Exchange, STSI program
         location: Sapporo, Japan
-        start_date: 2023-06
-        end_date: 2023-08
+        start_date: "2023-06"
+        end_date: "2023-08"
         summary: Worked with Prof. Atsuko Ikeda on exposure assessment and modelling of phosphate flame retardants in accumulated house dust and their association with allergy.
 
       - company: Larsen & Toubro
         position: Internship Trainee
         location: India
-        start_date: 2018-06
-        end_date: 2018-06
+        start_date: "2018-06"
 
     Education:
       - institution: Indian Institute of Technology Madras
         area: Air quality management
         degree: PhD
         location: Chennai, India
-        start_date: 2020
-        end_date: 2024
-        summary: Thesis: Air pollution hotspot management using image processing and machine learning techniques.
+        start_date: "2020"
+        end_date: "2024"
+        summary: "Thesis: Air pollution hotspot management using image processing and machine learning techniques."
 
       - institution: College of Engineering Guindy, Anna University
         area: Environmental Engineering
         degree: M.E.
         location: Chennai, India
-        start_date: 2017
-        end_date: 2019
+        start_date: "2017"
+        end_date: "2019"
         summary: CGPA 8.51/10. Thesis on ambient carbon monoxide levels and in-vehicle concentrations at traffic intersections.
 
       - institution: Bannari Amman Institute of Technology
         area: Civil Engineering
         degree: B.E.
         location: Tamil Nadu, India
-        start_date: 2012
-        end_date: 2016
+        start_date: "2012"
+        end_date: "2016"
         summary: CGPA 8.21/10. Undergraduate thesis on optimisation of reinforced concrete elements by traditional methods.
 
-    Awards:
-      - title: Research Excellence Award
-        date: 2024
-        awarder: Indian Institute of Technology Madras
+    Awards and Achievements:
+      - name: Research Excellence Award
+        date: "2024"
+        summary: Awarded by Indian Institute of Technology Madras.
 
-      - title: IITM International Travel Grant
-        date: 2024
-        awarder: Indian Institute of Technology Madras
+      - name: IITM International Travel Grant
+        date: "2024"
+        summary: Indian Institute of Technology Madras.
 
-      - title: Post-Doctoral Equivalent Research Fellowship
-        date: 2024
-        awarder: Indian Institute of Technology Madras
+      - name: Post-Doctoral Equivalent Research Fellowship
+        date: "2024"
+        summary: Indian Institute of Technology Madras.
 
-      - title: Half Time Research Assistantship
-        date: 2020-2024
-        awarder: Ministry of Human Resources and Development, India
+      - name: Half Time Research Assistantship
+        date: "2020-2024"
+        summary: Ministry of Human Resources and Development, India.
 
-      - title: Half Time Teaching Assistantship
-        date: 2017-2019
-        awarder: Ministry of Human Resources and Development, India
-      - title: JASSO Scholarship
-        date: 2023
-        awarder: Japan Student Services Organization
+      - name: JASSO Scholarship
+        date: "2023"
+        summary: Japan Student Services Organization.
 
-      - title: Eligibility for Assistant Professorship
-        date: 2019
-        awarder: University Grants Commission, India
+      - name: Eligibility for Assistant Professorship
+        date: "2019"
+        summary: University Grants Commission, India.
 
-      - title: BIT Achiever Award
-        date: 2016
-        awarder: Bannari Amman Institute of Technology
+      - name: Half Time Teaching Assistantship
+        date: "2017-2019"
+        summary: Ministry of Human Resources and Development, India.
+
+      - name: BIT Achiever Award
+        date: "2016"
+        summary: Bannari Amman Institute of Technology.
 
     Skills:
-      - name: Programming
+      - label: Programming
         details: Python, R, MATLAB
 
-      - name: Research methods and tools
+      - label: Research methods and tools
         details: Data analysis, machine learning, GIS, AERMOD, CALINE
 
     Languages:
-      - name: English and Tamil
-        summary: Strong reading, writing, and speaking competencies
+      - label: English and Tamil
+        details: Strong reading, writing, and speaking competencies.
 
-      - name: Japanese and Telugu
-        summary: Basic speaking competency
-
+      - label: Japanese and Telugu
+        details: Basic speaking competency.
