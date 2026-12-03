@@ -54,7 +54,7 @@ cv:
         location: Chennai, India
         start_date: 2020
         end_date: 2024
-        summary: Thesis: Air pollution hotspot management using image processing and machine learning techniques.
+        summary: "Thesis: Air pollution hotspot management using image processing and machine learning techniques."
 
       - institution: College of Engineering Guindy, Anna University
         area: Environmental Engineering
